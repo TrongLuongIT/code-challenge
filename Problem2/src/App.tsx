@@ -1,4 +1,4 @@
-import CurrencySwapForm from './components/NCurrencySwapForm';
+import CurrencySwapForm from './components/CurrencySwapForm';
 
 function App() {
   return (
