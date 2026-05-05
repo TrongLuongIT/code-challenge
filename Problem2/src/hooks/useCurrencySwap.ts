@@ -80,7 +80,6 @@ export const useCurrencySwap = () => {
     }
   };
 
-  console.log('isPending', isPending, isInitialLoading);
   const isDifferentCurrency =
     fromCurrency && toCurrency && fromCurrency.code !== toCurrency.code;
 
